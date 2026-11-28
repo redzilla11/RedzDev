@@ -129,9 +129,15 @@ a {
   letter-spacing: -0.8px;
   line-height: 1;
 }
-.brand svg {
-  width: 31px;
-  height: 31px;
+.brand-logo {
+  width: 44px;
+  height: 28px;
+  flex-shrink: 0;
+  mix-blend-mode: screen;
+}
+:root[data-theme="light"] .brand-logo {
+  filter: invert(1);
+  mix-blend-mode: multiply;
 }
 .brand-muted {
   font-weight: 450;
@@ -358,6 +364,9 @@ h1 {
   filter: drop-shadow(0 12px 22px #0004);
   transition: transform 0.3s;
 }
+.card-art.speed img {
+  border-radius: 50%;
+}
 .card:hover .card-art img {
   transform: translateY(-2px) scale(1.04);
 }
@@ -559,6 +568,9 @@ dialog.closing::backdrop {
   height: 58px;
   object-fit: contain;
   border-radius: 12px;
+}
+.modal-logo.speed {
+  border-radius: 50%;
 }
 .modal-header h2 {
   font-size: 24px;
@@ -833,9 +845,9 @@ h3.section-title {
     font-size: 19px;
     gap: 8px;
   }
-  .brand svg {
-    width: 27px;
-    height: 27px;
+  .brand-logo {
+    width: 36px;
+    height: 24px;
   }
   .header-links {
     gap: 16px;

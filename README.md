@@ -2,7 +2,7 @@
 
 Статическая библиотека программ независимого разработчика. Обычные HTML, CSS и JavaScript, без фреймворков, сервера и регистрации.
 
-Сайт: https://redzdev-apps.netlify.app/
+Сайт: https://redz-dev.netlify.app/
 
 Репозиторий: https://github.com/redzilla11/RedzDev
 
@@ -92,3 +92,4 @@ RedzSnow 1.0: используются готовые MSI, портативны�
 Дополнительно выполнены 27 проверок DOM-логики, включая отказ localStorage, ошибку загрузки каталога, повторную загрузку и ввод HTML в поиск. Конфигурация Netlify проверена по официальной JSON-схеме.
 
 Все пять файлов EXE/APK/MSI/ZIP доступны без авторизации: проверены HTTP 200, имена файлов в Content-Disposition и точные размеры. SHA-256 активов GitHub совпадают с локальными готовыми сборками. EXE внутри портативного ZIP RedzSnow совпадает с автономным EXE; в MSI подтверждены ProductName RedzSnow, ProductVersion 1.0.0 и Manufacturer RedzDev.
+

@@ -66,7 +66,10 @@ function renderCatalog() {
       "aria-label",
       `${p.name}, версия ${p.version}. Подробнее`,
     );
-    const art = node("div", `card-art ${p.artStyle === "snow" ? "snow" : ""}`);
+    const art = node(
+      "div",
+      `card-art ${p.artStyle === "snow" ? "snow" : p.artStyle === "speed" ? "speed" : ""}`,
+    );
     art.append(image(p.logo, "", ""));
     const body = node("div", "card-body");
     const heading = node("div", "card-heading");
@@ -97,7 +100,10 @@ function openProgram(p, trigger) {
   const h2 = node("h2", "", p.name);
   h2.id = "modal-title";
   title.append(h2, node("p", "", `Версия ${p.version}`));
-  header.append(image(p.logo, "", "modal-logo"), title);
+  header.append(
+    image(p.logo, "", `modal-logo ${p.artStyle === "speed" ? "speed" : ""}`),
+    title,
+  );
   details.append(header, node("p", "modal-description", p.description));
   if (p.screenshots?.length) {
     const shots = node("div", "screenshots");
