@@ -1,0 +1,39 @@
+{
+  "githubUrl": "https://github.com/redzilla11",
+  "programs": [
+    {
+      "id": "redzspeed",
+      "name": "RedzSpeed",
+      "version": "2.0",
+      "summary": "Проверка скорости интернет-соединения.",
+      "description": "Простая утилита для проверки скорости интернет-соединения. Измеряет скорость загрузки и отдачи, задержку и джиттер, помогает оценить производительность сети. Результаты проверок сохраняются на устройстве.",
+      "logo": "/assets/redzspeed.png",
+      "artStyle": "speed",
+      "platforms": ["Windows", "Android", "Web"],
+      "systems": ["Windows 10 / 11 · x64", "Android 10–16", "Web · современный браузер"],
+      "features": ["Скорость загрузки и отдачи", "Измерение задержки и джиттера", "История результатов на устройстве"],
+      "screenshots": [{"src": "/assets/redzspeed-screen.png", "alt": "RedzSpeed для Windows"}],
+      "downloads": [],
+      "websiteUrl": "https://redzspeed.netlify.app/",
+      "sourceUrl": null,
+      "downloadNote": ""
+    },
+    {
+      "id": "redzsnow",
+      "name": "RedzSnow",
+      "version": "1.0",
+      "summary": "Снегопад и звук ветра на рабочем столе.",
+      "description": "Атмосферное зимнее приложение для Windows с анимированным снежным пейзажем и звуком ветра. Настраивайте снегопад, выбирайте готовые режимы и управляйте приложением из трея. Графика и звук встроены — подключение к интернету не требуется.",
+      "logo": "/assets/redzsnow.ico",
+      "artStyle": "snow",
+      "platforms": ["Windows"],
+      "systems": ["Windows 10 / 11 · x64", "Автономная работа", "Среда .NET включена в EXE"],
+      "features": ["Шесть режимов снегопада", "Настройка снега и звука ветра", "Управление из системного трея", "Автопауза в полноэкранном режиме"],
+      "screenshots": [{"src": "/assets/redzsnow-screen.png", "alt": "RedzSnow · студия снегопада"}],
+      "downloads": [],
+      "websiteUrl": null,
+      "sourceUrl": null,
+      "downloadNote": ""
+    }
+  ]
+}

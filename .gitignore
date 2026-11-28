@@ -1,0 +1,5 @@
+.netlify/
+node_modules/
+release-assets/
+*.log
+.DS_Store
