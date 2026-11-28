@@ -1,50 +1,167 @@
 <!doctype html>
 <html lang="ru" data-theme="dark">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#111214">
-  <meta name="description" content="RedzDev — программы, приложения и утилиты для Windows, Android и Web. Описание, скриншоты и прямые ссылки на скачивание.">
-  <meta property="og:title" content="RedzDev — Программы">
-  <meta property="og:description" content="Библиотека программ и утилит независимого разработчика.">
-  <meta property="og:type" content="website">
-  <title>RedzDev — Программы</title>
-  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <script src="/theme.js"></script>
-  <link rel="stylesheet" href="/style.css">
-  <script src="/app.js" defer></script>
-</head>
-<body>
-  <a class="skip-link" href="#main">Перейти к программам</a>
-  <div class="shell">
-    <header class="header">
-      <a class="brand" href="/" aria-label="RedzDev — главная"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 25V7h11c6 0 8 8 3 11l8 7h-8l-7-7v7z" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round"/><path d="M11 12h6" stroke="currentColor" stroke-width="2.3"/></svg><span>Redz<span class="brand-muted">Dev</span></span></a>
-      <nav class="header-links" aria-label="Внешние ссылки">
-        <a data-social="github" href="https://github.com/redzilla11" target="_blank" rel="noopener noreferrer">GitHub<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M4 4h8v8"/></svg></a>
-        <a href="https://t.me/redzdev" target="_blank" rel="noopener noreferrer">Telegram<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M4 4h8v8"/></svg></a>
-        <span class="nav-divider" aria-hidden="true"></span>
-        <button class="icon-button theme-toggle" id="theme-toggle" aria-label="Включить светлую тему" title="Переключить тему"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15.4A8.5 8.5 0 0 1 8.6 4 8.5 8.5 0 1 0 20 15.4Z"/></svg></button>
-      </nav>
-    </header>
-    <main id="main">
-      <div class="page-title"><h1>Программы<span class="title-dot" aria-hidden="true">.</span></h1><span class="catalog-count" id="catalog-total" aria-label="Количество программ"></span></div>
-      <div class="toolbar">
-        <div class="filters" role="group" aria-label="Платформа">
-          <button data-filter="all" aria-pressed="true">Все</button>
-          <button data-filter="Windows" aria-pressed="false">Windows</button>
-          <button data-filter="Android" aria-pressed="false">Android</button>
-          <button data-filter="Web" aria-pressed="false">Web</button>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#111214" />
+    <meta
+      name="description"
+      content="RedzDev — программы, приложения и утилиты для Windows, Android и Web. Описание, скриншоты и прямые ссылки на скачивание."
+    />
+    <meta property="og:title" content="RedzDev — Программы" />
+    <meta
+      property="og:description"
+      content="Библиотека программ и утилит независимого разработчика."
+    />
+    <meta property="og:type" content="website" />
+    <title>RedzDev — Программы</title>
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <script src="/theme.js"></script>
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Перейти к программам</a>
+    <div class="shell">
+      <header class="header">
+        <a class="brand" href="/" aria-label="RedzDev — главная"
+          ><svg viewBox="0 0 32 32" aria-hidden="true">
+            <path
+              d="M5 25V7h11c6 0 8 8 3 11l8 7h-8l-7-7v7z"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.3"
+              stroke-linejoin="round"
+            />
+            <path d="M11 12h6" stroke="currentColor" stroke-width="2.3" /></svg
+          ><span>Redz<span class="brand-muted">Dev</span></span></a
+        >
+        <nav class="header-links" aria-label="Внешние ссылки">
+          <a
+            data-social="github"
+            href="https://github.com/redzilla11"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub<svg viewBox="0 0 16 16" aria-hidden="true">
+              <path d="M4 12 12 4M4 4h8v8" /></svg
+          ></a>
+          <a
+            href="https://t.me/redzdev"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Telegram<svg viewBox="0 0 16 16" aria-hidden="true">
+              <path d="M4 12 12 4M4 4h8v8" /></svg
+          ></a>
+          <span class="nav-divider" aria-hidden="true"></span>
+          <button
+            class="icon-button theme-toggle"
+            id="theme-toggle"
+            aria-label="Включить светлую тему"
+            title="Переключить тему"
+          >
+            <svg class="sun" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"
+              /></svg
+            ><svg class="moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 15.4A8.5 8.5 0 0 1 8.6 4 8.5 8.5 0 1 0 20 15.4Z" />
+            </svg>
+          </button>
+        </nav>
+      </header>
+      <main id="main">
+        <div class="page-title">
+          <h1>Программы</h1>
+          <span
+            class="catalog-count"
+            id="catalog-total"
+            aria-label="Количество программ"
+          ></span>
         </div>
-        <div class="search-wrap"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg><input id="search" type="search" placeholder="Поиск программ" aria-label="Поиск по названию" autocomplete="off" spellcheck="false"><kbd aria-hidden="true">/</kbd></div>
+        <div class="toolbar">
+          <div class="filters" role="group" aria-label="Платформа">
+            <button data-filter="all" aria-pressed="true">Все</button>
+            <button data-filter="Windows" aria-pressed="false">Windows</button>
+            <button data-filter="Android" aria-pressed="false">Android</button>
+            <button data-filter="Web" aria-pressed="false">Web</button>
+          </div>
+          <div class="search-wrap">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="10.8" cy="10.8" r="6.8" />
+              <path d="m16 16 4.5 4.5" /></svg
+            ><input
+              id="search"
+              type="search"
+              placeholder="Поиск программ"
+              aria-label="Поиск по названию"
+              autocomplete="off"
+              spellcheck="false"
+            /><kbd aria-hidden="true">/</kbd>
+          </div>
+        </div>
+        <p
+          class="sr-only"
+          id="results-status"
+          role="status"
+          aria-live="polite"
+        ></p>
+        <div class="catalog" id="catalog" aria-busy="true"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="10.8" cy="10.8" r="6.8" />
+            <path d="m16 16 4.5 4.5" />
+          </svg>
+          <h2>Ничего не найдено</h2>
+          <p>Попробуйте другое название или платформу.</p>
+          <button id="reset-search" class="quiet-button">Сбросить поиск</button>
+        </div>
+        <div class="empty-state" id="load-error" hidden>
+          <h2>Не удалось загрузить программы</h2>
+          <p>Проверьте соединение и попробуйте ещё раз.</p>
+          <button id="retry" class="quiet-button">Повторить</button>
+        </div>
+        <noscript
+          ><p class="noscript">
+            Для поиска и просмотра каталога включите JavaScript.
+            <a href="https://redzspeed.netlify.app/">Сайт RedzSpeed</a> ·
+            <a href="https://t.me/redzdev">Telegram RedzDev</a>
+          </p></noscript
+        >
+      </main>
+      <footer class="footer">
+        <span>© 2026 RedzDev</span>
+        <nav aria-label="Ссылки в подвале">
+          <a
+            data-social="github"
+            href="https://github.com/redzilla11"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub</a
+          ><span aria-hidden="true">·</span
+          ><a
+            href="https://t.me/redzdev"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Telegram</a
+          >
+        </nav>
+      </footer>
+    </div>
+    <dialog id="program-dialog" aria-labelledby="modal-title">
+      <div class="dialog-panel">
+        <div class="sheet-handle" aria-hidden="true"></div>
+        <button
+          class="icon-button close-dialog"
+          id="close-dialog"
+          aria-label="Закрыть окно"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="m6 6 12 12M6 18 18 6" />
+          </svg>
+        </button>
+        <div id="program-details"></div>
       </div>
-      <p class="sr-only" id="results-status" role="status" aria-live="polite"></p>
-      <div class="catalog" id="catalog" aria-busy="true"></div>
-      <div class="empty-state" id="empty-state" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg><h2>Ничего не найдено</h2><p>Попробуйте другое название или платформу.</p><button id="reset-search" class="quiet-button">Сбросить поиск</button></div>
-      <div class="empty-state" id="load-error" hidden><h2>Не удалось загрузить программы</h2><p>Проверьте соединение и попробуйте ещё раз.</p><button id="retry" class="quiet-button">Повторить</button></div>
-      <noscript><p class="noscript">Для поиска и просмотра каталога включите JavaScript. <a href="https://redzspeed.netlify.app/">Сайт RedzSpeed</a> · <a href="https://t.me/redzdev">Telegram RedzDev</a></p></noscript>
-    </main>
-    <footer class="footer"><span>© 2026 RedzDev</span><nav aria-label="Ссылки в подвале"><a data-social="github" href="https://github.com/redzilla11" target="_blank" rel="noopener noreferrer">GitHub</a><span aria-hidden="true">·</span><a href="https://t.me/redzdev" target="_blank" rel="noopener noreferrer">Telegram</a></nav></footer>
-  </div>
-  <dialog id="program-dialog" aria-labelledby="modal-title"><div class="dialog-panel"><div class="sheet-handle" aria-hidden="true"></div><button class="icon-button close-dialog" id="close-dialog" aria-label="Закрыть окно"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button><div id="program-details"></div></div></dialog>
-</body>
+    </dialog>
+  </body>
 </html>

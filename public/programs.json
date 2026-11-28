@@ -9,11 +9,7 @@
       "description": "Простая утилита для проверки скорости интернет-соединения. Измеряет скорость загрузки и отдачи, задержку и джиттер, помогает оценить производительность сети. Результаты проверок сохраняются на устройстве.",
       "logo": "/assets/redzspeed.png",
       "artStyle": "speed",
-      "platforms": [
-        "Windows",
-        "Android",
-        "Web"
-      ],
+      "platforms": ["Windows", "Android", "Web"],
       "systems": [
         "Windows 10 / 11 · x64",
         "Android 10–16",
@@ -66,9 +62,7 @@
       "description": "Атмосферное зимнее приложение для Windows с анимированным снежным пейзажем и звуком ветра. Настраивайте снегопад, выбирайте готовые режимы и управляйте приложением из трея. Графика и звук встроены — подключение к интернету не требуется.",
       "logo": "/assets/redzsnow.ico",
       "artStyle": "snow",
-      "platforms": [
-        "Windows"
-      ],
+      "platforms": ["Windows"],
       "systems": [
         "Windows 10 / 11 · x64",
         "Автономная работа",
@@ -86,10 +80,34 @@
           "alt": "RedzSnow · студия снегопада"
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "label": "Установщик · MSI",
+          "description": "Windows 10 / 11 · x64",
+          "kind": "file",
+          "url": "https://github.com/redzilla11/RedzDev/releases/download/redzsnow-v1.0.0/RedzSnow-Setup-x64.msi",
+          "sizeBytes": 70303744
+        },
+        {
+          "label": "Портативная версия · ZIP",
+          "description": "Распакуйте и запустите RedzSnow.exe",
+          "kind": "file",
+          "url": "https://github.com/redzilla11/RedzDev/releases/download/redzsnow-v1.0.0/RedzSnow-Portable-x64.zip",
+          "sizeBytes": 78370512
+        },
+        {
+          "label": "Автономная версия · EXE",
+          "description": "Запуск без установки",
+          "kind": "file",
+          "url": "https://github.com/redzilla11/RedzDev/releases/download/redzsnow-v1.0.0/RedzSnow.exe",
+          "sizeBytes": 78980278
+        }
+      ],
       "websiteUrl": null,
       "sourceUrl": null,
-      "downloadNote": ""
+      "downloadNote": "",
+      "releaseUrl": "https://github.com/redzilla11/RedzDev/releases/tag/redzsnow-v1.0.0",
+      "checksumsUrl": "https://github.com/redzilla11/RedzDev/releases/download/redzsnow-v1.0.0/SHA256SUMS.txt"
     }
   ]
 }
