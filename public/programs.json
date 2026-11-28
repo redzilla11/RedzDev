@@ -1,5 +1,5 @@
 {
-  "githubUrl": "https://github.com/redzilla11",
+  "githubUrl": "https://github.com/redzilla11/RedzDev",
   "programs": [
     {
       "id": "redzspeed",
@@ -9,14 +9,54 @@
       "description": "Простая утилита для проверки скорости интернет-соединения. Измеряет скорость загрузки и отдачи, задержку и джиттер, помогает оценить производительность сети. Результаты проверок сохраняются на устройстве.",
       "logo": "/assets/redzspeed.png",
       "artStyle": "speed",
-      "platforms": ["Windows", "Android", "Web"],
-      "systems": ["Windows 10 / 11 · x64", "Android 10–16", "Web · современный браузер"],
-      "features": ["Скорость загрузки и отдачи", "Измерение задержки и джиттера", "История результатов на устройстве"],
-      "screenshots": [{"src": "/assets/redzspeed-screen.png", "alt": "RedzSpeed для Windows"}],
-      "downloads": [],
+      "platforms": [
+        "Windows",
+        "Android",
+        "Web"
+      ],
+      "systems": [
+        "Windows 10 / 11 · x64",
+        "Android 10–16",
+        "Web · современный браузер"
+      ],
+      "features": [
+        "Скорость загрузки и отдачи",
+        "Измерение задержки и джиттера",
+        "История результатов на устройстве"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/redzspeed-screen.png",
+          "alt": "RedzSpeed для Windows"
+        }
+      ],
+      "downloads": [
+        {
+          "label": "Windows · EXE",
+          "description": "Windows 10 / 11 · x64",
+          "kind": "file",
+          "url": "https://github.com/redzilla11/RedzDev/releases/download/redzspeed-v2.0.0/RedzSpeed-Windows.exe",
+          "sizeBytes": 71948894
+        },
+        {
+          "label": "Android · APK",
+          "description": "Android 10–16",
+          "kind": "file",
+          "url": "https://github.com/redzilla11/RedzDev/releases/download/redzspeed-v2.0.0/RedzSpeed-Android.apk",
+          "sizeBytes": 19300830
+        },
+        {
+          "label": "Открыть сайт RedzSpeed",
+          "description": "Официальная веб-страница",
+          "kind": "web",
+          "url": "https://redzspeed.netlify.app/"
+        }
+      ],
       "websiteUrl": "https://redzspeed.netlify.app/",
       "sourceUrl": null,
-      "downloadNote": ""
+      "downloadNote": "",
+      "releaseUrl": "https://github.com/redzilla11/RedzDev/releases/tag/redzspeed-v2.0.0",
+      "checksumsUrl": "https://github.com/redzilla11/RedzDev/releases/download/redzspeed-v2.0.0/SHA256SUMS.txt"
     },
     {
       "id": "redzsnow",
@@ -26,10 +66,26 @@
       "description": "Атмосферное зимнее приложение для Windows с анимированным снежным пейзажем и звуком ветра. Настраивайте снегопад, выбирайте готовые режимы и управляйте приложением из трея. Графика и звук встроены — подключение к интернету не требуется.",
       "logo": "/assets/redzsnow.ico",
       "artStyle": "snow",
-      "platforms": ["Windows"],
-      "systems": ["Windows 10 / 11 · x64", "Автономная работа", "Среда .NET включена в EXE"],
-      "features": ["Шесть режимов снегопада", "Настройка снега и звука ветра", "Управление из системного трея", "Автопауза в полноэкранном режиме"],
-      "screenshots": [{"src": "/assets/redzsnow-screen.png", "alt": "RedzSnow · студия снегопада"}],
+      "platforms": [
+        "Windows"
+      ],
+      "systems": [
+        "Windows 10 / 11 · x64",
+        "Автономная работа",
+        "Среда .NET включена в EXE"
+      ],
+      "features": [
+        "Шесть режимов снегопада",
+        "Настройка снега и звука ветра",
+        "Управление из системного трея",
+        "Автопауза в полноэкранном режиме"
+      ],
+      "screenshots": [
+        {
+          "src": "/assets/redzsnow-screen.png",
+          "alt": "RedzSnow · студия снегопада"
+        }
+      ],
       "downloads": [],
       "websiteUrl": null,
       "sourceUrl": null,

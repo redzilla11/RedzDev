@@ -132,7 +132,8 @@ function openProgram(p, trigger) {
   if (!downloadList.children.length && !p.downloadNote) downloads.append(node('p', 'download-note', 'Файлы для скачивания пока не опубликованы.'));
   details.append(downloads);
   const links = node('div', 'modal-links');
-  for (const [label, value] of [['Исходный код на GitHub', p.sourceUrl], ['Официальный сайт', p.websiteUrl]]) {
+  for (const [label, value] of [['Исходный код на GitHub', p.sourceUrl], ['GitHub Releases', p.releaseUrl], ['Контрольные суммы', p.checksumsUrl], ['Официальный сайт', p.websiteUrl]]) {
+    if (label === 'Официальный сайт' && p.downloads?.some(d => d.kind === 'web' && d.url === value)) continue;
     const url = safeURL(value);
     if (!url) continue;
     const a = externalLink(url, '');
