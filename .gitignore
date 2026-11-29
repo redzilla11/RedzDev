@@ -1,4 +1,5 @@
 .netlify/
+.layero/
 node_modules/
 release-assets/
 *.log
