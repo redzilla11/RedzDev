@@ -25,7 +25,8 @@ function node(tag, className, text) {
 function safeURL(value) {
   if (typeof value !== "string" || !value) return null;
   try {
-    const url = new URL(value, location.origin);
+    const path = value.startsWith("/assets/") ? `.${value}` : value;
+    const url = new URL(path, document.baseURI);
     return url.protocol === "https:" ||
       (url.origin === location.origin && url.protocol === "http:")
       ? url.href
@@ -286,7 +287,7 @@ async function loadCatalog() {
   $("#empty-state").hidden = true;
   catalog.setAttribute("aria-busy", "true");
   try {
-    const response = await fetch("/programs.json");
+    const response = await fetch("./programs.json");
     if (!response.ok) throw new Error(`Catalog HTTP ${response.status}`);
     const data = await response.json();
     if (!Array.isArray(data.programs)) throw new Error("Invalid catalog");
