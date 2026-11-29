@@ -2,9 +2,9 @@
 
 Статическая библиотека программ независимого разработчика. Обычные HTML, CSS и JavaScript, без фреймворков, сервера и регистрации.
 
-Сайт: https://jaroslav20160109.sourcecraft.site/redzdev/
+Сайт: https://redzdev.sourcecraft.site/
 
-Репозиторий SourceCraft: https://sourcecraft.dev/jaroslav20160109/redzdev
+Репозиторий SourceCraft: https://sourcecraft.dev/redzdev/redzdev
 
 Резервная публикация Netlify: https://redz-dev.netlify.app/
 
